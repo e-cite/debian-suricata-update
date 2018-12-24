@@ -1,0 +1,23 @@
+Source: suricata-update
+Maintainer: Sascha Steinbiss <satta@debian.org>
+Section: net
+Priority: optional
+Build-Depends: debhelper (>= 11),
+               dh-python,
+               python3-all,
+               python3-setuptools,
+               python3-yaml,
+               help2man,
+               asciidoctor
+Standards-Version: 4.2.1
+Vcs-Browser: https://salsa.debian.org/pkg-suricata-team/suricata-update
+Vcs-Git: https://salsa.debian.org/pkg-suricata-team/suricata-update.git
+Homepage: https://github.com/OISF/suricata-update
+
+Package: suricata-update
+Architecture: any
+Depends: ${misc:Depends},
+         ${python3:Depends},
+         python3-yaml
+Description: tool for updating Suricata rules
+ TODO

@@ -1,0 +1,32 @@
+--- a/setup.py
++++ b/setup.py
+@@ -15,18 +15,18 @@
+     print("Suricata-Update requires Python 2.7 or newer.")
+     sys.exit(0)
+ 
+-def write_git_revision():
+-    if not os.path.exists(".git"):
+-        return
+-    try:
+-        revision = subprocess.check_output(
+-            ["git", "rev-parse", "--short", "HEAD"])
+-        with open("./suricata/update/revision.py", "w") as fileobj:
+-            fileobj.write("revision = '%s'" % (revision.decode().strip()))
+-    except Exception as err:
+-        print("Failed to get current git revision: %s" % (err))
++#def write_git_revision():
++#    if not os.path.exists(".git"):
++#        return
++#    try:
++#        revision = subprocess.check_output(
++#            ["git", "rev-parse", "--short", "HEAD"])
++#        with open("./suricata/update/revision.py", "w") as fileobj:
++#            fileobj.write("revision = '%s'" % (revision.decode().strip()))
++#    except Exception as err:
++#        print("Failed to get current git revision: %s" % (err))
+ 
+-write_git_revision()
++#write_git_revision()
+ 
+ args = {
+     "name": "suricata-update",
