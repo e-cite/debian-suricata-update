@@ -14,7 +14,7 @@ override_dh_auto_clean:
 
 override_dh_installman:
 	mkdir -p $(mandir)
-	#asciidoctor -a docdate='' -b manpage -o $(mandir)/suricata-update.1 $(debfolder)/suricata-update.1.adoc
+	help2man --no-discard-stderr -N -n 'tool to update Suricata sources' bin/suricata-update > $(mandir)/suricata-update.1
 	dh_installman --
 
 override_dh_auto_test:

@@ -7,8 +7,7 @@ Build-Depends: debhelper (>= 11),
                python3-all,
                python3-setuptools,
                python3-yaml,
-               help2man,
-               asciidoctor
+               help2man
 Standards-Version: 4.2.1
 Vcs-Browser: https://salsa.debian.org/pkg-suricata-team/suricata-update
 Vcs-Git: https://salsa.debian.org/pkg-suricata-team/suricata-update.git
@@ -20,4 +19,8 @@ Depends: ${misc:Depends},
          ${python3:Depends},
          python3-yaml
 Description: tool for updating Suricata rules
- TODO
+ suricata-update is a tool to easily and reliably fetch and update rule sets
+ for the Suricata IDS/IPS system. It queries external upstream rule sources
+ such as Emerging Threat/Proofpoint's rule sets and others, taking into
+ account user accounts and preferences, and merges all rules into one file
+ to be loaded into Suricata.
