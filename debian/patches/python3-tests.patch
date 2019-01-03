@@ -1,3 +1,6 @@
+Description: force Python 3 for script
+Author: Sascha Steinbiss <satta@debian.org>
+Last-Update: 2019-01-03
 --- a/bin/suricata-update
 +++ b/bin/suricata-update
 @@ -1,4 +1,4 @@

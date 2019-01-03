@@ -1,3 +1,8 @@
+Description: remove git revision
+ The upstream version assumes that it is installed from a Git repository
+ and tries to insert the Git commit ID into the code.
+Author: Sascha Steinbiss <satta@debian.org>
+Last-Update: 2019-01-03
 --- a/setup.py
 +++ b/setup.py
 @@ -15,18 +15,18 @@
