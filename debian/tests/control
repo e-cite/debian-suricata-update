@@ -1,0 +1,3 @@
+Test-Command: suricata-update
+Depends: @, suricata
+Restrictions: needs-root, allow-stderr
