@@ -1,5 +1,5 @@
 suricata-update (1.0.3-1) unstable; urgency=low
 
-  * Initial packaging (Closes: #)
+  * Initial packaging (Closes: #918805)
 
  -- Sascha Steinbiss <satta@debian.org>  Mon, 24 Dec 2018 13:30:53 +0000
