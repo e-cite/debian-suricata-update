@@ -1,3 +1,9 @@
+suricata-update (1.0.5-1) experimental; urgency=medium
+
+  * New upstream release.
+
+ -- Sascha Steinbiss <satta@debian.org>  Thu, 02 May 2019 11:34:15 +0200
+
 suricata-update (1.0.4-1) experimental; urgency=medium
 
   * New upstream release.
