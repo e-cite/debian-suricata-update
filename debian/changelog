@@ -1,3 +1,9 @@
+suricata-update (1.0.5-2) unstable; urgency=medium
+
+  * Source upload to unstable.
+
+ -- Sascha Steinbiss <satta@debian.org>  Mon, 08 Jul 2019 17:42:15 +0200
+
 suricata-update (1.0.5-1) experimental; urgency=medium
 
   * New upstream release.
