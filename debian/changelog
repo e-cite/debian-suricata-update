@@ -1,3 +1,9 @@
+suricata-update (1.0.5-3) unstable; urgency=medium
+
+  * Make this package co-installable with suricata using Python3.
+
+ -- Sascha Steinbiss <satta@debian.org>  Sat, 07 Sep 2019 18:58:59 +0200
+
 suricata-update (1.0.5-2) unstable; urgency=medium
 
   * Source upload to unstable.

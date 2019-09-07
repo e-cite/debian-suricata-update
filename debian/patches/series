@@ -1,2 +1,3 @@
 remove-revision-update.patch
 python3-tests.patch
+no-suricata-python-package.patch
