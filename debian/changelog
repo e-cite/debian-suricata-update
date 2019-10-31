@@ -1,3 +1,9 @@
+suricata-update (1.1.0-1) unstable; urgency=medium
+
+  * New upstream release.
+
+ -- Sascha Steinbiss <satta@debian.org>  Thu, 31 Oct 2019 11:48:24 +0100
+
 suricata-update (1.0.5-3) unstable; urgency=medium
 
   * Make this package co-installable with suricata using Python3.
