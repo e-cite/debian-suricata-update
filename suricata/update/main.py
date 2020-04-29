@@ -467,11 +467,13 @@ def load_filters(filename):
             line = line.rsplit(" #")[0]
 
             line = re.sub(r'\\\$', '$', line)  # needed to escape $ in pp
-            rule_filter = ModifyRuleFilter.parse(line)
-            if rule_filter:
-                filters.append(rule_filter)
-            else:
-                log.error("Failed to parse modify filter: %s" % (line))
+            try:
+                rule_filter = ModifyRuleFilter.parse(line)
+                if rule_filter:
+                    filters.append(rule_filter)
+            except Exception as err:
+                raise exceptions.ApplicationError(
+                    "Failed to parse modify filter: {}".format(line))
 
     return filters
 
@@ -1463,12 +1465,10 @@ def _main():
                 rulemap[rule.id] = fltr.run(rule)
                 drop_count += 1
 
-    # Apply modify filters.
-    for fltr in modify_filters:
-        for key, rule in rulemap.items():
+        for fltr in modify_filters:
             if fltr.match(rule):
                 new_rule = fltr.run(rule)
-                if new_rule and new_rule.format() != rule.format():
+                if new_rule:
                     rulemap[rule.id] = new_rule
                     modify_count += 1
 
