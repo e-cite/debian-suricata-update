@@ -1,6 +1,7 @@
 suricata-update (1.2.0-1) unstable; urgency=medium
 
   * New upstream release.
+  * Use debhelper 13.
 
  -- Sascha Steinbiss <satta@debian.org>  Wed, 07 Oct 2020 09:14:50 +0200
 
