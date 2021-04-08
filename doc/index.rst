@@ -8,7 +8,9 @@ suricata-update - A Suricata Rule Update Tool
    quickstart
    update
    update-sources
+   list-sources
    enable-source
-   add-source
    disable-source
    remove-source
+   add-source
+   check-versions

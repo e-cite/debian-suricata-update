@@ -30,11 +30,6 @@ Options
    be due to just recently downloaded, or the remote checksum matching
    the cached copy.
 
-.. option:: --merged=<filename>
-
-   Write a single file containing all rules. This can be used in
-   addition to ``--output`` or instead of ``--output``.
-
 .. option:: --no-merge
 
    Do not merge the rules into a single rule file.
@@ -250,6 +245,13 @@ Example converting all alert rules to drop::
 Example converting all drop rules with noalert back to alert::
 
   re:. "^drop(.*)noalert(.*)" "alert\\1noalert\\2"  
+
+Order of application of configuration files
+===========================================
+1. disable.conf
+2. enable.conf
+3. drop.conf
+4. modify.conf
 
 Example Configuration Files
 ===========================
