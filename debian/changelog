@@ -1,3 +1,16 @@
+suricata-update (1.2.3-1) unstable; urgency=medium
+
+  * New upstream release.
+
+ -- Sascha Steinbiss <satta@debian.org>  Sat, 06 Nov 2021 19:07:36 +0100
+
+suricata-update (1.2.2-1) unstable; urgency=medium
+
+  * New upstream release.
+  * Update watchfile.
+
+ -- Sascha Steinbiss <satta@debian.org>  Tue, 02 Nov 2021 22:58:21 +0100
+
 suricata-update (1.2.1-1~bpo10+1) buster-backports; urgency=medium
 
   * Rebuild for buster-backports.
