@@ -1,3 +1,9 @@
+suricata-update (1.2.3-1~bpo11+1) bullseye-backports; urgency=medium
+
+  * Rebuild for bullseye-backports.
+
+ -- Sascha Steinbiss <satta@debian.org>  Tue, 23 Nov 2021 09:41:42 +0100
+
 suricata-update (1.2.3-1) unstable; urgency=medium
 
   * New upstream release.
