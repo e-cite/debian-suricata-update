@@ -1,3 +1,9 @@
+suricata-update (1.2.7-1) unstable; urgency=medium
+
+  * New upstream release.
+
+ -- Sascha Steinbiss <satta@debian.org>  Sat, 04 Feb 2023 21:23:15 +0100
+
 suricata-update (1.2.6-1) unstable; urgency=medium
 
   * New upstream release.
