@@ -1,5 +1,21 @@
 # Change Log
 
+## 1.2.7 - 2022-01-30
+- Embed an index that has been formatted so diffs are more readable.
+- Documentation update with respect to how Suricata-Update is bundled
+  with all versions of Suricata now.
+
+## 1.2.6 - 2022-11-25
+- Allow checksum URL to be specified by the index:
+  https://redmine.openinfosecfoundation.org/issues/5684
+- Metadata rule matching for disable, enable and drop:
+  https://redmine.openinfosecfoundation.org/issues/5561
+
+## 1.2.5 - 2022-09-22
+- Update entrypoint search path when not installed with distutils. This is
+  required for installation when bundled with Suricata 6.0.7 or newer:
+  https://redmine.openinfosecfoundation.org/issues/5313
+
 ## 1.2.4 - 2022-04-19
 - Fix multiple modifications to a rule:
   https://redmine.openinfosecfoundation.org/issues/4259
