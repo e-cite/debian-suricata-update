@@ -16,6 +16,7 @@ The ``add-source`` adds a source to the set of enabled sources by
 URL. It is useful to add a source that is not provided in the index.
 
 Options
+=======
 
 .. option:: --http-header "Header: Value"
 

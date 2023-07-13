@@ -1,5 +1,24 @@
 # Change Log
 
+## 1.3.0 - 2023-07-07
+
+- Fix loading of configuration files specified in update.yaml:
+  https://redmine.openinfosecfoundation.org/issues/6172
+
+## 1.3.0-rc1 - 2022-01-30
+- Be consistent about warning about old index. The index won't be
+  automatically updated now in some cases and not in others. Instead
+  opt to never auto-update:
+  https://redmine.openinfosecfoundation.org/issues/3249
+- Better flowbit resolution logging in verbose mode
+  https://redmine.openinfosecfoundation.org/issues/3205
+- Hide advanced command line options from help output:
+  https://redmine.openinfosecfoundation.org/issues/3974
+- Allow spaces in custom HTTP headers. Redmine issue
+  https://redmine.openinfosecfoundation.org/issues/4362
+- Better error message on invalid source specification:
+  https://redmine.openinfosecfoundation.org/issues/5141
+
 ## 1.2.7 - 2022-01-30
 - Embed an index that has been formatted so diffs are more readable.
 - Documentation update with respect to how Suricata-Update is bundled
