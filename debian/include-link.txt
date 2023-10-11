@@ -1,0 +1,5 @@
+[SEE ALSO]
+
+More information on suricata-update can be found in the online documentation
+.UR https://suricata-update.readthedocs.io
+.UE .
