@@ -4,7 +4,7 @@ Upstream-Contact: Jason Ish <ish@unx.ca>
 Source: https://github.com/OISF/suricata-update
 
 Files: *
-Copyright: (C) 2017-2018 Open Information Security Foundation
+Copyright: (C) 2017-2019 Open Information Security Foundation
 License: GPL-2
 
 Files: suricata/update/config.py
@@ -33,7 +33,7 @@ Copyright: Steven J. Bethard <steven.bethard@gmail.com>
 License: Python
 
 Files: debian/*
-Copyright: (C) 2018-2023 Sascha Steinbiss <satta@debian.org>
+Copyright: (C) 2018-2024 Sascha Steinbiss <satta@debian.org>
 License: GPL-2
 
 License: GPL-2
