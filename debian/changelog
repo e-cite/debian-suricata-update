@@ -1,6 +1,7 @@
-suricata-update (1.3.6-1) experimental; urgency=medium
+suricata-update (1.3.6-1~exp1) experimental; urgency=medium
 
   * New upstream release.
+  * Target experimental for now.
   * Add Recommends on suricata.
 
  -- Sascha Steinbiss <satta@debian.org>  Sun, 03 Aug 2025 19:29:55 +0200
