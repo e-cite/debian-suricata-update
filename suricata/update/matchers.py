@@ -101,6 +101,14 @@ class IdRuleMatcher(object):
             parts = entry.split(":")
             if not parts:
                 return None
+
+            # The first part musth parse as a number, if not, its
+            # not a signature ID expression.
+            try:
+                int(parts[0])
+            except:
+                return None
+
             if len(parts) == 1:
                 try:
                     signatureId = int(parts[0])
@@ -122,6 +130,10 @@ class IdRuleMatcher(object):
                     matcher.signatureIds.append((generatorId, signatureId, rev))
                 except:
                     return None
+
+        # If no valid signature IDs were parsed, return None
+        if not matcher.signatureIds:
+            return None
 
         return matcher
 
@@ -228,7 +240,6 @@ class MetadataRuleMatch(object):
         for entry in rule.metadata:
             parts = entry.strip().split(" ", 1)
             if parts[0].strip().lower() == self.key and parts[1].strip().lower() == self.value:
-                print(rule)
                 return True
         return False
 
@@ -301,7 +312,7 @@ class DropRuleFilter(object):
 
     def run(self, rule):
         drop_rule = suricata.update.rule.parse(re.sub(
-            r"^\w+", "drop", rule.raw))
+            r"^\w+", "drop", rule.raw), rule.group)
         drop_rule.enabled = rule.enabled
         return drop_rule
 
