@@ -1,5 +1,6 @@
 Description: Do not formally ship suricata package
 Author: Sascha Steinbiss <satta@debian.org>
+Forwarded: not-needed
 Last-Update: 2019-09-07
 --- a/setup.py
 +++ b/setup.py

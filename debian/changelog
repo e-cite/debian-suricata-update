@@ -4,6 +4,7 @@ suricata-update (1.3.7-1.1) UNRELEASED; urgency=medium
   * Add d/salsa-ci.yml
   * d/control: Bump standards version from 4.7.2 to 4.7.3
     Removed 'Priority: optional' since now obsolete.
+  * d/patches/: Add 'Forwarded: not-needed' to all Debian patches
 
  -- Andreas Dolp <dev@andreas-dolp.de>  Mon, 29 Dec 2025 21:39:47 +0100
 
