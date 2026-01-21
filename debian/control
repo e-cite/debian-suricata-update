@@ -1,5 +1,6 @@
 Source: suricata-update
 Maintainer: Sascha Steinbiss <satta@debian.org>
+Uploaders: Andreas Dolp <dev@andreas-dolp.de>
 Section: net
 Build-Depends: debhelper-compat (= 13),
                dh-python,
