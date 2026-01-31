@@ -1,3 +1,9 @@
+suricata-update (1.3.7-2~bpo13+1) trixie-backports; urgency=medium
+
+  * Rebuild for trixie-backports.
+
+ -- Andreas Dolp <dev@andreas-dolp.de>  Sat, 31 Jan 2026 09:04:36 +0100
+
 suricata-update (1.3.7-2) unstable; urgency=medium
 
   [ Sascha Steinbiss ]
